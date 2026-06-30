@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Image Encryption Tool</title>
+
+    <!-- CSS File -->
+    <!-- <link rel="stylesheet" href="task211.css" /> -->
+    <link rel="stylesheet" href="task211.css" />
+  </head>
+
+  <body>
+    <div class="page-header">
+      <h1>🔒 Image Encryption Tool</h1>
+
+      <p>
+        Welcome! Upload an image and protect it using pixel-based encryption
+        techniques.
+      </p>
+
+      <p class="tagline">
+        Encrypt and decrypt images securely using simple pixel manipulation
+        algorithms.
+      </p>
+    </div>
+
+    <div class="container">
+      <h2>Image Encryption Tool</h2>
+
+      <label for="imageInput">Select Image</label>
+      <input type="file" id="imageInput" accept="image/*" />
+
+      <label for="key">Encryption Key</label>
+      <input type="number" id="key" placeholder="Enter key value (e.g. 50)" />
+
+      <div class="buttons">
+        <button type="button" onclick="encryptImage()">Encrypt</button>
+
+        <button type="button" onclick="decryptImage()">Decrypt</button>
+      </div>
+
+      <canvas id="canvas"></canvas>
+
+      <button type="button" id="downloadBtn" onclick="downloadImage()">
+        Download Result
+      </button>
+    </div>
+
+    <!-- JavaScript File -->
+    <script src="taqsk2.js"></script>
+  </body>
+</html>
